@@ -1,0 +1,411 @@
+[ 2026-05-06 17:42:41,223 ] asyncio - DEBUG - Using proactor: IocpProactor
+[ 2026-05-06 17:42:50,572 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:42:50,572 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[0:6]
+[ 2026-05-06 17:42:50,586 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[7:8]
+[ 2026-05-06 17:42:50,586 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:42:50,587 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:42:50,587 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[9:12]
+[ 2026-05-06 17:42:50,587 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[13:15]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[16:31]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[32:33]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[34:45]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[46:55]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[56:74]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[75:76]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[77:91]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[92:97]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[98:118]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[119:123]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[124:131]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[132:133]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[134:155]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[156:157]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[158:180]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[181:182]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[183:201]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[202:203]
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:42:50,589 ] python_multipart.multipart - DEBUG - Calling on_end with no data
+[ 2026-05-06 17:42:50,589 ] root - INFO - Entered get_usvisa_data_as_dict method as VehicleData class
+[ 2026-05-06 17:42:50,589 ] root - INFO - Created vehicle data dict
+[ 2026-05-06 17:42:50,589 ] root - INFO - Exited get_vehicle_data_as_dict method as VehicleData class
+[ 2026-05-06 17:42:50,602 ] root - INFO - Entered predict method of VehicleDataClassifier class
+[ 2026-05-06 17:42:50,608 ] botocore.hooks - DEBUG - Changing event name from creating-client-class.iot-data to creating-client-class.iot-data-plane
+[ 2026-05-06 17:42:50,613 ] botocore.hooks - DEBUG - Changing event name from before-call.apigateway to before-call.api-gateway
+[ 2026-05-06 17:42:50,613 ] botocore.hooks - DEBUG - Changing event name from request-created.machinelearning.Predict to request-created.machine-learning.Predict
+[ 2026-05-06 17:42:50,613 ] botocore.hooks - DEBUG - Changing event name from before-parameter-build.autoscaling.CreateLaunchConfiguration to before-parameter-build.auto-scaling.CreateLaunchConfiguration
+[ 2026-05-06 17:42:50,619 ] botocore.hooks - DEBUG - Changing event name from before-parameter-build.route53 to before-parameter-build.route-53
+[ 2026-05-06 17:42:50,622 ] botocore.hooks - DEBUG - Changing event name from request-created.cloudsearchdomain.Search to request-created.cloudsearch-domain.Search
+[ 2026-05-06 17:42:50,623 ] botocore.hooks - DEBUG - Changing event name from docs.*.autoscaling.CreateLaunchConfiguration.complete-section to docs.*.auto-scaling.CreateLaunchConfiguration.complete-section
+[ 2026-05-06 17:42:50,623 ] botocore.hooks - DEBUG - Changing event name from before-parameter-build.logs.CreateExportTask to before-parameter-build.cloudwatch-logs.CreateExportTask
+[ 2026-05-06 17:42:50,623 ] botocore.hooks - DEBUG - Changing event name from docs.*.logs.CreateExportTask.complete-section to docs.*.cloudwatch-logs.CreateExportTask.complete-section
+[ 2026-05-06 17:42:50,623 ] botocore.hooks - DEBUG - Changing event name from before-parameter-build.cloudsearchdomain.Search to before-parameter-build.cloudsearch-domain.Search
+[ 2026-05-06 17:42:50,623 ] botocore.hooks - DEBUG - Changing event name from docs.*.cloudsearchdomain.Search.complete-section to docs.*.cloudsearch-domain.Search.complete-section
+[ 2026-05-06 17:42:50,888 ] botocore.loaders - DEBUG - Loading JSON file: D:\MLOPS\proj1\vehicle\lib\site-packages\boto3\data\s3\2006-03-01\resources-1.json
+[ 2026-05-06 17:42:50,890 ] botocore.loaders - DEBUG - Loading JSON file: D:\MLOPS\proj1\vehicle\lib\site-packages\botocore\data\endpoints.json
+[ 2026-05-06 17:42:50,931 ] botocore.loaders - DEBUG - Loading JSON file: D:\MLOPS\proj1\vehicle\lib\site-packages\botocore\data\sdk-default-configuration.json
+[ 2026-05-06 17:42:50,932 ] botocore.hooks - DEBUG - Event choose-service-name: calling handler <function handle_service_name_alias at 0x0000029308260040>
+[ 2026-05-06 17:42:51,227 ] botocore.loaders - DEBUG - Loading JSON file: D:\MLOPS\proj1\vehicle\lib\site-packages\botocore\data\s3\2006-03-01\service-2.json.gz
+[ 2026-05-06 17:42:51,341 ] botocore.loaders - DEBUG - Loading JSON file: D:\MLOPS\proj1\vehicle\lib\site-packages\botocore\data\s3\2006-03-01\service-2.sdk-extras.json
+[ 2026-05-06 17:42:51,636 ] botocore.loaders - DEBUG - Loading JSON file: D:\MLOPS\proj1\vehicle\lib\site-packages\botocore\data\s3\2006-03-01\endpoint-rule-set-1.json.gz
+[ 2026-05-06 17:42:51,638 ] botocore.loaders - DEBUG - Loading JSON file: D:\MLOPS\proj1\vehicle\lib\site-packages\botocore\data\partitions.json
+[ 2026-05-06 17:42:51,652 ] botocore.hooks - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_post at 0x00000293081EC4C0>
+[ 2026-05-06 17:42:51,652 ] botocore.hooks - DEBUG - Event creating-client-class.s3: calling handler <function lazy_call.<locals>._handler at 0x00000293392870D0>
+[ 2026-05-06 17:42:51,655 ] botocore.hooks - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_url at 0x00000293081EC280>
+[ 2026-05-06 17:42:51,656 ] botocore.configprovider - DEBUG - Looking for endpoint for s3 via: environment_service
+[ 2026-05-06 17:42:51,656 ] botocore.configprovider - DEBUG - Looking for endpoint for s3 via: environment_global
+[ 2026-05-06 17:42:51,656 ] botocore.configprovider - DEBUG - Looking for endpoint for s3 via: config_service
+[ 2026-05-06 17:42:51,656 ] botocore.configprovider - DEBUG - Looking for endpoint for s3 via: config_global
+[ 2026-05-06 17:42:51,657 ] botocore.configprovider - DEBUG - No configured endpoint found.
+[ 2026-05-06 17:42:51,661 ] botocore.endpoint - DEBUG - Setting s3 timeout as (60, 60)
+[ 2026-05-06 17:42:51,672 ] botocore.loaders - DEBUG - Loading JSON file: D:\MLOPS\proj1\vehicle\lib\site-packages\botocore\data\_retry.json
+[ 2026-05-06 17:42:51,673 ] botocore.client - DEBUG - Registering retry handlers for service: s3
+[ 2026-05-06 17:42:51,673 ] botocore.utils - DEBUG - Registering S3 region redirector handler
+[ 2026-05-06 17:42:51,674 ] botocore.utils - DEBUG - Registering S3Express Identity Resolver
+[ 2026-05-06 17:42:51,675 ] boto3.resources.factory - DEBUG - Loading s3:s3
+[ 2026-05-06 17:42:51,676 ] botocore.hooks - DEBUG - Event choose-service-name: calling handler <function handle_service_name_alias at 0x0000029308260040>
+[ 2026-05-06 17:42:51,682 ] botocore.hooks - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_post at 0x00000293081EC4C0>
+[ 2026-05-06 17:42:51,682 ] botocore.hooks - DEBUG - Event creating-client-class.s3: calling handler <function lazy_call.<locals>._handler at 0x00000293392870D0>
+[ 2026-05-06 17:42:51,683 ] botocore.hooks - DEBUG - Event creating-client-class.s3: calling handler <function add_generate_presigned_url at 0x00000293081EC280>
+[ 2026-05-06 17:42:51,683 ] botocore.configprovider - DEBUG - Looking for endpoint for s3 via: environment_service
+[ 2026-05-06 17:42:51,683 ] botocore.configprovider - DEBUG - Looking for endpoint for s3 via: environment_global
+[ 2026-05-06 17:42:51,683 ] botocore.configprovider - DEBUG - Looking for endpoint for s3 via: config_service
+[ 2026-05-06 17:42:51,683 ] botocore.configprovider - DEBUG - Looking for endpoint for s3 via: config_global
+[ 2026-05-06 17:42:51,684 ] botocore.configprovider - DEBUG - No configured endpoint found.
+[ 2026-05-06 17:42:51,686 ] botocore.endpoint - DEBUG - Setting s3 timeout as (60, 60)
+[ 2026-05-06 17:42:51,686 ] botocore.client - DEBUG - Registering retry handlers for service: s3
+[ 2026-05-06 17:42:51,686 ] botocore.utils - DEBUG - Registering S3 region redirector handler
+[ 2026-05-06 17:42:51,686 ] botocore.utils - DEBUG - Registering S3Express Identity Resolver
+[ 2026-05-06 17:42:51,686 ] root - INFO - Entered the get_file_object method of SimpleStorageService class
+[ 2026-05-06 17:42:51,686 ] root - INFO - Entered the get_bucket method of SimpleStorageService class
+[ 2026-05-06 17:42:51,686 ] boto3.resources.factory - DEBUG - Loading s3:Bucket
+[ 2026-05-06 17:42:51,686 ] boto3.resources.model - DEBUG - Renaming Bucket attribute name
+[ 2026-05-06 17:42:51,686 ] botocore.hooks - DEBUG - Event creating-resource-class.s3.Bucket: calling handler <function lazy_call.<locals>._handler at 0x00000293392E2A60>
+[ 2026-05-06 17:42:51,686 ] root - INFO - Exited the get_bucket method of SimpleStorageService class
+[ 2026-05-06 17:42:51,917 ] botocore.loaders - DEBUG - Loading JSON file: D:\MLOPS\proj1\vehicle\lib\site-packages\botocore\data\s3\2006-03-01\paginators-1.json
+[ 2026-05-06 17:42:51,922 ] botocore.loaders - DEBUG - Loading JSON file: D:\MLOPS\proj1\vehicle\lib\site-packages\botocore\data\s3\2006-03-01\paginators-1.sdk-extras.json
+[ 2026-05-06 17:42:51,923 ] boto3.resources.collection - DEBUG - Calling paginated s3:list_objects with {'Bucket': 'my-model-mlopsproj-02', 'Prefix': 'model.pkl'}
+[ 2026-05-06 17:42:51,924 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.ListObjects: calling handler <function set_list_objects_encoding_type_url at 0x0000029308283280>
+[ 2026-05-06 17:42:51,924 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.ListObjects: calling handler <function validate_bucket_name at 0x000002930827BF70>
+[ 2026-05-06 17:42:51,924 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.ListObjects: calling handler <function remove_bucket_from_url_paths_from_model at 0x00000293082850D0>
+[ 2026-05-06 17:42:51,924 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.ListObjects: calling handler <bound method S3RegionRedirectorv2.annotate_request_context of <botocore.utils.S3RegionRedirectorv2 object at 0x000002933A022FD0>>
+[ 2026-05-06 17:42:51,925 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.ListObjects: calling handler <bound method ClientCreator._inject_s3_input_parameters of <botocore.client.ClientCreator object at 0x00000293393852E0>>
+[ 2026-05-06 17:42:51,925 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.ListObjects: calling handler <function generate_idempotent_uuid at 0x000002930827BDC0>
+[ 2026-05-06 17:42:51,925 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.ListObjects: calling handler <function _handle_request_validation_mode_member at 0x0000029308285790>
+[ 2026-05-06 17:42:51,925 ] botocore.hooks - DEBUG - Event before-endpoint-resolution.s3: calling handler <function customize_endpoint_resolver_builtins at 0x0000029308285280>
+[ 2026-05-06 17:42:51,925 ] botocore.hooks - DEBUG - Event before-endpoint-resolution.s3: calling handler <bound method S3RegionRedirectorv2.redirect_from_cache of <botocore.utils.S3RegionRedirectorv2 object at 0x000002933A022FD0>>
+[ 2026-05-06 17:42:51,926 ] botocore.regions - DEBUG - Calling endpoint provider with parameters: {'Bucket': 'my-model-mlopsproj-02', 'Region': 'us-east-1', 'UseFIPS': False, 'UseDualStack': False, 'ForcePathStyle': False, 'Accelerate': False, 'UseGlobalEndpoint': True, 'Prefix': 'model.pkl', 'DisableMultiRegionAccessPoints': False, 'UseArnRegion': True, 'DisableS3ExpressSessionAuth': False}
+[ 2026-05-06 17:42:51,927 ] botocore.regions - DEBUG - Endpoint provider result: https://my-model-mlopsproj-02.s3.amazonaws.com
+[ 2026-05-06 17:42:51,928 ] botocore.regions - DEBUG - Selecting from endpoint provider's list of auth schemes: "sigv4". User selected auth scheme is: "None"
+[ 2026-05-06 17:42:51,928 ] botocore.regions - DEBUG - Selected auth type "v4" as "v4" with signing context params: {'region': 'us-east-1', 'signing_name': 's3', 'disableDoubleEncoding': True}
+[ 2026-05-06 17:42:51,929 ] botocore.hooks - DEBUG - Event before-call.s3.ListObjects: calling handler <function add_expect_header at 0x0000029308282310>
+[ 2026-05-06 17:42:51,929 ] botocore.hooks - DEBUG - Event before-call.s3.ListObjects: calling handler <bound method S3ExpressIdentityResolver.apply_signing_cache_key of <botocore.utils.S3ExpressIdentityResolver object at 0x000002933A033040>>
+[ 2026-05-06 17:42:51,929 ] botocore.hooks - DEBUG - Event before-call.s3.ListObjects: calling handler <function add_recursion_detection_header at 0x000002930827B8B0>
+[ 2026-05-06 17:42:51,929 ] botocore.hooks - DEBUG - Event before-call.s3.ListObjects: calling handler <function inject_api_version_header_if_needed at 0x0000029308283670>
+[ 2026-05-06 17:42:51,929 ] botocore.endpoint - DEBUG - Making request for OperationModel(name=ListObjects) with params: {'url_path': '', 'query_string': {'prefix': 'model.pkl', 'encoding-type': 'url'}, 'method': 'GET', 'headers': {'User-Agent': 'Boto3/1.42.97 md/Botocore#1.42.97 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.9.0 md/pyimpl#CPython m/e,b,D,C,Z cfg/retry-mode#legacy Botocore/1.42.97 Resource'}, 'body': b'', 'auth_path': '/my-model-mlopsproj-02/', 'url': 'https://my-model-mlopsproj-02.s3.amazonaws.com/?prefix=model.pkl&encoding-type=url', 'context': {'client_region': 'us-east-1', 'client_config': <botocore.config.Config object at 0x0000029339FCC430>, 'has_streaming_input': False, 'auth_type': 'v4', 'unsigned_payload': None, 'auth_options': ['aws.auth#sigv4'], 'encoding_type_auto_set': True, 's3_redirect': {'redirected': False, 'bucket': 'my-model-mlopsproj-02', 'params': {'Bucket': 'my-model-mlopsproj-02', 'Prefix': 'model.pkl', 'EncodingType': 'url'}}, 'input_params': {'Bucket': 'my-model-mlopsproj-02', 'Prefix': 'model.pkl'}, 'signing': {'region': 'us-east-1', 'signing_name': 's3', 'disableDoubleEncoding': True}, 'endpoint_properties': {'authSchemes': [{'disableDoubleEncoding': True, 'name': 'sigv4', 'signingName': 's3', 'signingRegion': 'us-east-1'}]}}}
+[ 2026-05-06 17:42:51,930 ] botocore.hooks - DEBUG - Event request-created.s3.ListObjects: calling handler <bound method RequestSigner.handler of <botocore.signers.RequestSigner object at 0x0000029339FCC460>>
+[ 2026-05-06 17:42:51,930 ] botocore.hooks - DEBUG - Event choose-signer.s3.ListObjects: calling handler <bound method ClientCreator._default_s3_presign_to_sigv2 of <botocore.client.ClientCreator object at 0x00000293393852E0>>
+[ 2026-05-06 17:42:51,930 ] botocore.hooks - DEBUG - Event choose-signer.s3.ListObjects: calling handler <function set_operation_specific_signer at 0x000002930827BAF0>
+[ 2026-05-06 17:42:51,931 ] botocore.hooks - DEBUG - Event before-sign.s3.ListObjects: calling handler <function remove_arn_from_signing_path at 0x00000293082851F0>
+[ 2026-05-06 17:42:51,931 ] botocore.hooks - DEBUG - Event before-sign.s3.ListObjects: calling handler <function _set_extra_headers_for_unsigned_request at 0x0000029308285820>
+[ 2026-05-06 17:42:51,931 ] botocore.hooks - DEBUG - Event before-sign.s3.ListObjects: calling handler <bound method S3ExpressIdentityResolver.resolve_s3express_identity of <botocore.utils.S3ExpressIdentityResolver object at 0x000002933A033040>>
+[ 2026-05-06 17:42:51,931 ] botocore.auth - DEBUG - Calculating signature using v4 auth.
+[ 2026-05-06 17:42:51,932 ] botocore.auth - DEBUG - CanonicalRequest:
+GET
+/
+encoding-type=url&prefix=model.pkl
+host:my-model-mlopsproj-02.s3.amazonaws.com
+x-amz-content-sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+x-amz-date:20260506T121251Z
+
+host;x-amz-content-sha256;x-amz-date
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+[ 2026-05-06 17:42:51,932 ] botocore.auth - DEBUG - StringToSign:
+AWS4-HMAC-SHA256
+20260506T121251Z
+20260506/us-east-1/s3/aws4_request
+3b0026d4373c026d88be5b8bd15cb656c4c9698007f0c8ac79aa49391cce7186
+[ 2026-05-06 17:42:51,932 ] botocore.auth - DEBUG - Signature:
+039b2d4c349b9e515d1189b6363112032eb4f3f5458875f87459e87573231546
+[ 2026-05-06 17:42:51,932 ] botocore.hooks - DEBUG - Event request-created.s3.ListObjects: calling handler <bound method UserAgentString.rebuild_and_replace_user_agent_handler of <botocore.useragent.UserAgentString object at 0x000002933A022A00>>
+[ 2026-05-06 17:42:51,933 ] botocore.hooks - DEBUG - Event request-created.s3.ListObjects: calling handler <function add_retry_headers at 0x0000029308285040>
+[ 2026-05-06 17:42:51,933 ] botocore.endpoint - DEBUG - Sending http request: <AWSPreparedRequest stream_output=False, method=GET, url=https://my-model-mlopsproj-02.s3.amazonaws.com/?prefix=model.pkl&encoding-type=url, headers={'User-Agent': b'Boto3/1.42.97 md/Botocore#1.42.97 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.9.0 md/pyimpl#CPython m/e,b,D,C,Z cfg/retry-mode#legacy Botocore/1.42.97 Resource', 'X-Amz-Date': b'20260506T121251Z', 'X-Amz-Content-SHA256': b'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855', 'Authorization': b'AWS4-HMAC-SHA256 Credential=AKIA4XLGVUBMM72QG7LX/20260506/us-east-1/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=039b2d4c349b9e515d1189b6363112032eb4f3f5458875f87459e87573231546', 'amz-sdk-invocation-id': b'42bfcfdd-f10c-4566-86a5-e19dfbd4cd52', 'amz-sdk-request': b'attempt=1'}>
+[ 2026-05-06 17:42:51,934 ] botocore.httpsession - DEBUG - Certificate path: D:\MLOPS\proj1\vehicle\lib\site-packages\certifi\cacert.pem
+[ 2026-05-06 17:42:51,934 ] urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): my-model-mlopsproj-02.s3.amazonaws.com:443
+[ 2026-05-06 17:42:53,069 ] urllib3.connectionpool - DEBUG - https://my-model-mlopsproj-02.s3.amazonaws.com:443 "GET /?prefix=model.pkl&encoding-type=url HTTP/1.1" 200 None
+[ 2026-05-06 17:42:53,070 ] botocore.hooks - DEBUG - Event before-parse.s3.ListObjects: calling handler <function _handle_200_error at 0x0000029308285550>
+[ 2026-05-06 17:42:53,070 ] botocore.hooks - DEBUG - Event before-parse.s3.ListObjects: calling handler <function handle_expires_header at 0x00000293082853A0>
+[ 2026-05-06 17:42:53,070 ] botocore.parsers - DEBUG - Response headers: {'x-amz-id-2': 'o5jKE8QegyjpeG9iCBL0he3ctyF0foyZinKYLwSUSvMHGQ5q1JrtIJ70DnqEwKS3tZVohJ+1LJU=', 'x-amz-request-id': '8N8BF6EE0AZPM8CT', 'Date': 'Wed, 06 May 2026 12:12:40 GMT', 'x-amz-bucket-region': 'us-east-1', 'Content-Type': 'application/xml', 'Transfer-Encoding': 'chunked', 'Server': 'AmazonS3'}
+[ 2026-05-06 17:42:53,071 ] botocore.parsers - DEBUG - Response body:
+b'<?xml version="1.0" encoding="UTF-8"?>\n<ListBucketResult xmlns="http://s3.amazonaws.com/doc/2006-03-01/"><Name>my-model-mlopsproj-02</Name><Prefix>model.pkl</Prefix><Marker></Marker><MaxKeys>1000</MaxKeys><EncodingType>url</EncodingType><IsTruncated>false</IsTruncated><Contents><Key>model.pkl</Key><LastModified>2026-05-06T12:11:57.000Z</LastModified><ETag>&quot;ec1085c702f218ebd43663ab211c856d-2&quot;</ETag><ChecksumAlgorithm>CRC32</ChecksumAlgorithm><ChecksumType>COMPOSITE</ChecksumType><Size>9394438</Size><Owner><ID>7d63a387fa12090e223c9a4a31af350f692bcd56974015fa97f53b5e3627f6d8</ID></Owner><StorageClass>STANDARD</StorageClass></Contents></ListBucketResult>'
+[ 2026-05-06 17:42:53,072 ] botocore.hooks - DEBUG - Event needs-retry.s3.ListObjects: calling handler <function _update_status_code at 0x0000029308285700>
+[ 2026-05-06 17:42:53,072 ] botocore.hooks - DEBUG - Event needs-retry.s3.ListObjects: calling handler <botocore.retryhandler.RetryHandler object at 0x000002933A022F40>
+[ 2026-05-06 17:42:53,073 ] botocore.retryhandler - DEBUG - No retry needed.
+[ 2026-05-06 17:42:53,073 ] botocore.hooks - DEBUG - Event needs-retry.s3.ListObjects: calling handler <bound method S3RegionRedirectorv2.redirect_from_error of <botocore.utils.S3RegionRedirectorv2 object at 0x000002933A022FD0>>
+[ 2026-05-06 17:42:53,073 ] botocore.hooks - DEBUG - Event after-call.s3.ListObjects: calling handler <function decode_list_object at 0x0000029308283310>
+[ 2026-05-06 17:42:53,073 ] boto3.resources.factory - DEBUG - Loading s3:ObjectSummary
+[ 2026-05-06 17:42:53,074 ] boto3.resources.model - DEBUG - Renaming ObjectSummary attribute key
+[ 2026-05-06 17:42:53,076 ] botocore.hooks - DEBUG - Event creating-resource-class.s3.ObjectSummary: calling handler <function lazy_call.<locals>._handler at 0x00000293392E2C10>
+[ 2026-05-06 17:42:53,076 ] root - INFO - Exited the get_file_object method of SimpleStorageService class
+[ 2026-05-06 17:42:53,077 ] boto3.resources.action - DEBUG - Calling s3:get_object with {'Bucket': 'my-model-mlopsproj-02', 'Key': 'model.pkl'}
+[ 2026-05-06 17:42:53,077 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.GetObject: calling handler <function sse_md5 at 0x0000029308282040>
+[ 2026-05-06 17:42:53,078 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.GetObject: calling handler <function validate_bucket_name at 0x000002930827BF70>
+[ 2026-05-06 17:42:53,078 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.GetObject: calling handler <function remove_bucket_from_url_paths_from_model at 0x00000293082850D0>
+[ 2026-05-06 17:42:53,078 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.GetObject: calling handler <bound method S3RegionRedirectorv2.annotate_request_context of <botocore.utils.S3RegionRedirectorv2 object at 0x000002933A022FD0>>
+[ 2026-05-06 17:42:53,078 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.GetObject: calling handler <bound method ClientCreator._inject_s3_input_parameters of <botocore.client.ClientCreator object at 0x00000293393852E0>>
+[ 2026-05-06 17:42:53,078 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.GetObject: calling handler <function generate_idempotent_uuid at 0x000002930827BDC0>
+[ 2026-05-06 17:42:53,079 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.GetObject: calling handler <function _handle_request_validation_mode_member at 0x0000029308285790>
+[ 2026-05-06 17:42:53,079 ] botocore.hooks - DEBUG - Event before-endpoint-resolution.s3: calling handler <function customize_endpoint_resolver_builtins at 0x0000029308285280>
+[ 2026-05-06 17:42:53,079 ] botocore.hooks - DEBUG - Event before-endpoint-resolution.s3: calling handler <bound method S3RegionRedirectorv2.redirect_from_cache of <botocore.utils.S3RegionRedirectorv2 object at 0x000002933A022FD0>>
+[ 2026-05-06 17:42:53,079 ] botocore.regions - DEBUG - Calling endpoint provider with parameters: {'Bucket': 'my-model-mlopsproj-02', 'Region': 'us-east-1', 'UseFIPS': False, 'UseDualStack': False, 'ForcePathStyle': False, 'Accelerate': False, 'UseGlobalEndpoint': True, 'Key': 'model.pkl', 'DisableMultiRegionAccessPoints': False, 'UseArnRegion': True, 'DisableS3ExpressSessionAuth': False}
+[ 2026-05-06 17:42:53,080 ] botocore.regions - DEBUG - Endpoint provider result: https://my-model-mlopsproj-02.s3.amazonaws.com
+[ 2026-05-06 17:42:53,080 ] botocore.regions - DEBUG - Selecting from endpoint provider's list of auth schemes: "sigv4". User selected auth scheme is: "None"
+[ 2026-05-06 17:42:53,080 ] botocore.regions - DEBUG - Selected auth type "v4" as "v4" with signing context params: {'region': 'us-east-1', 'signing_name': 's3', 'disableDoubleEncoding': True}
+[ 2026-05-06 17:42:53,081 ] botocore.hooks - DEBUG - Event before-call.s3.GetObject: calling handler <function add_expect_header at 0x0000029308282310>
+[ 2026-05-06 17:42:53,081 ] botocore.hooks - DEBUG - Event before-call.s3.GetObject: calling handler <bound method S3ExpressIdentityResolver.apply_signing_cache_key of <botocore.utils.S3ExpressIdentityResolver object at 0x000002933A033040>>
+[ 2026-05-06 17:42:53,081 ] botocore.hooks - DEBUG - Event before-call.s3.GetObject: calling handler <function add_recursion_detection_header at 0x000002930827B8B0>
+[ 2026-05-06 17:42:53,081 ] botocore.hooks - DEBUG - Event before-call.s3.GetObject: calling handler <function inject_api_version_header_if_needed at 0x0000029308283670>
+[ 2026-05-06 17:42:53,081 ] botocore.endpoint - DEBUG - Making request for OperationModel(name=GetObject) with params: {'url_path': '/model.pkl', 'query_string': {}, 'method': 'GET', 'headers': {'x-amz-checksum-mode': 'ENABLED', 'User-Agent': 'Boto3/1.42.97 md/Botocore#1.42.97 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.9.0 md/pyimpl#CPython m/e,D,b,Z cfg/retry-mode#legacy Botocore/1.42.97 Resource'}, 'body': b'', 'auth_path': '/my-model-mlopsproj-02/model.pkl', 'url': 'https://my-model-mlopsproj-02.s3.amazonaws.com/model.pkl', 'context': {'client_region': 'us-east-1', 'client_config': <botocore.config.Config object at 0x0000029339FCC430>, 'has_streaming_input': False, 'auth_type': 'v4', 'unsigned_payload': None, 'auth_options': ['aws.auth#sigv4'], 's3_redirect': {'redirected': False, 'bucket': 'my-model-mlopsproj-02', 'params': {'Bucket': 'my-model-mlopsproj-02', 'Key': 'model.pkl', 'ChecksumMode': 'ENABLED'}}, 'input_params': {'Bucket': 'my-model-mlopsproj-02', 'Key': 'model.pkl'}, 'signing': {'region': 'us-east-1', 'signing_name': 's3', 'disableDoubleEncoding': True}, 'endpoint_properties': {'authSchemes': [{'disableDoubleEncoding': True, 'name': 'sigv4', 'signingName': 's3', 'signingRegion': 'us-east-1'}]}, 'checksum': {'response_algorithms': ['crc32', 'sha1', 'sha256', 'sha512']}}}
+[ 2026-05-06 17:42:53,082 ] botocore.hooks - DEBUG - Event request-created.s3.GetObject: calling handler <bound method RequestSigner.handler of <botocore.signers.RequestSigner object at 0x0000029339FCC460>>
+[ 2026-05-06 17:42:53,082 ] botocore.hooks - DEBUG - Event choose-signer.s3.GetObject: calling handler <bound method ClientCreator._default_s3_presign_to_sigv2 of <botocore.client.ClientCreator object at 0x00000293393852E0>>
+[ 2026-05-06 17:42:53,083 ] botocore.hooks - DEBUG - Event choose-signer.s3.GetObject: calling handler <function set_operation_specific_signer at 0x000002930827BAF0>
+[ 2026-05-06 17:42:53,083 ] botocore.hooks - DEBUG - Event before-sign.s3.GetObject: calling handler <function remove_arn_from_signing_path at 0x00000293082851F0>
+[ 2026-05-06 17:42:53,083 ] botocore.hooks - DEBUG - Event before-sign.s3.GetObject: calling handler <function _set_extra_headers_for_unsigned_request at 0x0000029308285820>
+[ 2026-05-06 17:42:53,083 ] botocore.hooks - DEBUG - Event before-sign.s3.GetObject: calling handler <bound method S3ExpressIdentityResolver.resolve_s3express_identity of <botocore.utils.S3ExpressIdentityResolver object at 0x000002933A033040>>
+[ 2026-05-06 17:42:53,083 ] botocore.auth - DEBUG - Calculating signature using v4 auth.
+[ 2026-05-06 17:42:53,083 ] botocore.auth - DEBUG - CanonicalRequest:
+GET
+/model.pkl
+
+host:my-model-mlopsproj-02.s3.amazonaws.com
+x-amz-checksum-mode:ENABLED
+x-amz-content-sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+x-amz-date:20260506T121253Z
+
+host;x-amz-checksum-mode;x-amz-content-sha256;x-amz-date
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+[ 2026-05-06 17:42:53,084 ] botocore.auth - DEBUG - StringToSign:
+AWS4-HMAC-SHA256
+20260506T121253Z
+20260506/us-east-1/s3/aws4_request
+8b5d120f93552e1c0019e3fb889c294d601835e024b34df6b88006022c79ba85
+[ 2026-05-06 17:42:53,084 ] botocore.auth - DEBUG - Signature:
+cafea3a41c851662e14c8d0a9299bbbbe695ba6bea65d6f4b2bdc52fc7e8f5f2
+[ 2026-05-06 17:42:53,084 ] botocore.hooks - DEBUG - Event request-created.s3.GetObject: calling handler <bound method UserAgentString.rebuild_and_replace_user_agent_handler of <botocore.useragent.UserAgentString object at 0x000002933A022A00>>
+[ 2026-05-06 17:42:53,084 ] botocore.hooks - DEBUG - Event request-created.s3.GetObject: calling handler <function add_retry_headers at 0x0000029308285040>
+[ 2026-05-06 17:42:53,084 ] botocore.endpoint - DEBUG - Sending http request: <AWSPreparedRequest stream_output=True, method=GET, url=https://my-model-mlopsproj-02.s3.amazonaws.com/model.pkl, headers={'x-amz-checksum-mode': b'ENABLED', 'User-Agent': b'Boto3/1.42.97 md/Botocore#1.42.97 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.9.0 md/pyimpl#CPython m/e,D,b,Z cfg/retry-mode#legacy Botocore/1.42.97 Resource', 'X-Amz-Date': b'20260506T121253Z', 'X-Amz-Content-SHA256': b'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855', 'Authorization': b'AWS4-HMAC-SHA256 Credential=AKIA4XLGVUBMM72QG7LX/20260506/us-east-1/s3/aws4_request, SignedHeaders=host;x-amz-checksum-mode;x-amz-content-sha256;x-amz-date, Signature=cafea3a41c851662e14c8d0a9299bbbbe695ba6bea65d6f4b2bdc52fc7e8f5f2', 'amz-sdk-invocation-id': b'a37b8688-093f-469a-8857-68131acd899e', 'amz-sdk-request': b'attempt=1'}>
+[ 2026-05-06 17:42:53,086 ] botocore.httpsession - DEBUG - Certificate path: D:\MLOPS\proj1\vehicle\lib\site-packages\certifi\cacert.pem
+[ 2026-05-06 17:42:53,584 ] urllib3.connectionpool - DEBUG - https://my-model-mlopsproj-02.s3.amazonaws.com:443 "GET /model.pkl HTTP/1.1" 200 9394438
+[ 2026-05-06 17:42:53,584 ] botocore.httpchecksum - DEBUG - Skipping checksum validation. Response did not contain one of the following algorithms: ['crc32', 'sha1', 'sha256', 'sha512'].
+[ 2026-05-06 17:42:53,585 ] botocore.hooks - DEBUG - Event before-parse.s3.GetObject: calling handler <function _handle_200_error at 0x0000029308285550>
+[ 2026-05-06 17:42:53,585 ] botocore.hooks - DEBUG - Event before-parse.s3.GetObject: calling handler <function handle_expires_header at 0x00000293082853A0>
+[ 2026-05-06 17:42:53,586 ] botocore.parsers - DEBUG - Response headers: {'x-amz-id-2': 'JqUM0y/uQpZx+WOa8ecF0o1Can5DIVIpsAwHG9i7VAjQjVcFs4oc1WvNUCaeoTpH7FF8oV8JodM=', 'x-amz-request-id': '8N8B7RP713JMG6A2', 'Date': 'Wed, 06 May 2026 12:12:40 GMT', 'Last-Modified': 'Wed, 06 May 2026 12:11:57 GMT', 'ETag': '"ec1085c702f218ebd43663ab211c856d-2"', 'x-amz-checksum-crc32': 'rjC65g==-2', 'x-amz-checksum-type': 'COMPOSITE', 'x-amz-server-side-encryption': 'AES256', 'Accept-Ranges': 'bytes', 'Content-Type': 'binary/octet-stream', 'Content-Length': '9394438', 'Server': 'AmazonS3'}
+[ 2026-05-06 17:42:53,586 ] botocore.parsers - DEBUG - Response body:
+<botocore.response.StreamingBody object at 0x000002933A127DF0>
+[ 2026-05-06 17:42:53,586 ] botocore.hooks - DEBUG - Event needs-retry.s3.GetObject: calling handler <function _update_status_code at 0x0000029308285700>
+[ 2026-05-06 17:42:53,586 ] botocore.hooks - DEBUG - Event needs-retry.s3.GetObject: calling handler <botocore.retryhandler.RetryHandler object at 0x000002933A022F40>
+[ 2026-05-06 17:42:53,586 ] botocore.retryhandler - DEBUG - No retry needed.
+[ 2026-05-06 17:42:53,586 ] botocore.hooks - DEBUG - Event needs-retry.s3.GetObject: calling handler <bound method S3RegionRedirectorv2.redirect_from_error of <botocore.utils.S3RegionRedirectorv2 object at 0x000002933A022FD0>>
+[ 2026-05-06 17:42:53,586 ] boto3.resources.action - DEBUG - Response: {'ResponseMetadata': {'RequestId': '8N8B7RP713JMG6A2', 'HostId': 'JqUM0y/uQpZx+WOa8ecF0o1Can5DIVIpsAwHG9i7VAjQjVcFs4oc1WvNUCaeoTpH7FF8oV8JodM=', 'HTTPStatusCode': 200, 'HTTPHeaders': {'x-amz-id-2': 'JqUM0y/uQpZx+WOa8ecF0o1Can5DIVIpsAwHG9i7VAjQjVcFs4oc1WvNUCaeoTpH7FF8oV8JodM=', 'x-amz-request-id': '8N8B7RP713JMG6A2', 'date': 'Wed, 06 May 2026 12:12:40 GMT', 'last-modified': 'Wed, 06 May 2026 12:11:57 GMT', 'etag': '"ec1085c702f218ebd43663ab211c856d-2"', 'x-amz-checksum-crc32': 'rjC65g==-2', 'x-amz-checksum-type': 'COMPOSITE', 'x-amz-server-side-encryption': 'AES256', 'accept-ranges': 'bytes', 'content-type': 'binary/octet-stream', 'content-length': '9394438', 'server': 'AmazonS3'}, 'RetryAttempts': 0}, 'AcceptRanges': 'bytes', 'LastModified': datetime.datetime(2026, 5, 6, 12, 11, 57, tzinfo=tzutc()), 'ContentLength': 9394438, 'ETag': '"ec1085c702f218ebd43663ab211c856d-2"', 'ChecksumCRC32': 'rjC65g==-2', 'ChecksumType': 'COMPOSITE', 'ContentType': 'binary/octet-stream', 'ServerSideEncryption': 'AES256', 'Metadata': {}, 'Body': <botocore.response.StreamingBody object at 0x000002933A127DF0>}
+[ 2026-05-06 17:43:13,296 ] root - INFO - Production model loaded from S3 bucket.
+[ 2026-05-06 17:43:13,299 ] root - INFO - Starting prediction process.
+[ 2026-05-06 17:43:13,316 ] root - INFO - Using the trained model to get predictions
+[ 2026-05-06 17:45:38,331 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:45:38,331 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[0:6]
+[ 2026-05-06 17:45:38,331 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[7:8]
+[ 2026-05-06 17:45:38,332 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:45:38,332 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:45:38,332 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[9:12]
+[ 2026-05-06 17:45:38,332 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[13:15]
+[ 2026-05-06 17:45:38,333 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:45:38,333 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:45:38,333 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[16:31]
+[ 2026-05-06 17:45:38,334 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[32:33]
+[ 2026-05-06 17:45:38,334 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:45:38,334 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:45:38,334 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[34:45]
+[ 2026-05-06 17:45:38,334 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[46:48]
+[ 2026-05-06 17:45:38,335 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:45:38,335 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:45:38,335 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[49:67]
+[ 2026-05-06 17:45:38,335 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[68:69]
+[ 2026-05-06 17:45:38,335 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:45:38,336 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:45:38,336 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[70:84]
+[ 2026-05-06 17:45:38,336 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[85:90]
+[ 2026-05-06 17:45:38,336 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:45:38,336 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:45:38,336 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[91:111]
+[ 2026-05-06 17:45:38,336 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[112:114]
+[ 2026-05-06 17:45:38,337 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:45:38,337 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:45:38,337 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[115:122]
+[ 2026-05-06 17:45:38,337 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[123:125]
+[ 2026-05-06 17:45:38,337 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:45:38,337 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:45:38,337 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[126:147]
+[ 2026-05-06 17:45:38,338 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[148:149]
+[ 2026-05-06 17:45:38,338 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:45:38,338 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:45:38,338 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[150:172]
+[ 2026-05-06 17:45:38,338 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[173:174]
+[ 2026-05-06 17:45:38,338 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:45:38,338 ] python_multipart.multipart - DEBUG - Calling on_field_start with no data
+[ 2026-05-06 17:45:38,338 ] python_multipart.multipart - DEBUG - Calling on_field_name with data[175:193]
+[ 2026-05-06 17:45:38,338 ] python_multipart.multipart - DEBUG - Calling on_field_data with data[194:195]
+[ 2026-05-06 17:45:38,338 ] python_multipart.multipart - DEBUG - Calling on_field_end with no data
+[ 2026-05-06 17:45:38,338 ] python_multipart.multipart - DEBUG - Calling on_end with no data
+[ 2026-05-06 17:45:38,340 ] root - INFO - Entered get_usvisa_data_as_dict method as VehicleData class
+[ 2026-05-06 17:45:38,340 ] root - INFO - Created vehicle data dict
+[ 2026-05-06 17:45:38,340 ] root - INFO - Exited get_vehicle_data_as_dict method as VehicleData class
+[ 2026-05-06 17:45:38,342 ] root - INFO - Entered predict method of VehicleDataClassifier class
+[ 2026-05-06 17:45:38,343 ] root - INFO - Entered the get_file_object method of SimpleStorageService class
+[ 2026-05-06 17:45:38,344 ] root - INFO - Entered the get_bucket method of SimpleStorageService class
+[ 2026-05-06 17:45:38,344 ] boto3.resources.factory - DEBUG - Loading s3:Bucket
+[ 2026-05-06 17:45:38,345 ] boto3.resources.model - DEBUG - Renaming Bucket attribute name
+[ 2026-05-06 17:45:38,347 ] botocore.hooks - DEBUG - Event creating-resource-class.s3.Bucket: calling handler <function lazy_call.<locals>._handler at 0x00000293392E2A60>
+[ 2026-05-06 17:45:38,347 ] root - INFO - Exited the get_bucket method of SimpleStorageService class
+[ 2026-05-06 17:45:38,348 ] boto3.resources.collection - DEBUG - Calling paginated s3:list_objects with {'Bucket': 'my-model-mlopsproj-02', 'Prefix': 'model.pkl'}
+[ 2026-05-06 17:45:38,348 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.ListObjects: calling handler <function set_list_objects_encoding_type_url at 0x0000029308283280>
+[ 2026-05-06 17:45:38,348 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.ListObjects: calling handler <function validate_bucket_name at 0x000002930827BF70>
+[ 2026-05-06 17:45:38,348 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.ListObjects: calling handler <function remove_bucket_from_url_paths_from_model at 0x00000293082850D0>
+[ 2026-05-06 17:45:38,350 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.ListObjects: calling handler <bound method S3RegionRedirectorv2.annotate_request_context of <botocore.utils.S3RegionRedirectorv2 object at 0x000002933A022FD0>>
+[ 2026-05-06 17:45:38,350 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.ListObjects: calling handler <bound method ClientCreator._inject_s3_input_parameters of <botocore.client.ClientCreator object at 0x00000293393852E0>>
+[ 2026-05-06 17:45:38,351 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.ListObjects: calling handler <function generate_idempotent_uuid at 0x000002930827BDC0>
+[ 2026-05-06 17:45:38,351 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.ListObjects: calling handler <function _handle_request_validation_mode_member at 0x0000029308285790>
+[ 2026-05-06 17:45:38,351 ] botocore.hooks - DEBUG - Event before-endpoint-resolution.s3: calling handler <function customize_endpoint_resolver_builtins at 0x0000029308285280>
+[ 2026-05-06 17:45:38,352 ] botocore.hooks - DEBUG - Event before-endpoint-resolution.s3: calling handler <bound method S3RegionRedirectorv2.redirect_from_cache of <botocore.utils.S3RegionRedirectorv2 object at 0x000002933A022FD0>>
+[ 2026-05-06 17:45:38,352 ] botocore.regions - DEBUG - Calling endpoint provider with parameters: {'Bucket': 'my-model-mlopsproj-02', 'Region': 'us-east-1', 'UseFIPS': False, 'UseDualStack': False, 'ForcePathStyle': False, 'Accelerate': False, 'UseGlobalEndpoint': True, 'Prefix': 'model.pkl', 'DisableMultiRegionAccessPoints': False, 'UseArnRegion': True, 'DisableS3ExpressSessionAuth': False}
+[ 2026-05-06 17:45:38,353 ] botocore.regions - DEBUG - Endpoint provider result: https://my-model-mlopsproj-02.s3.amazonaws.com
+[ 2026-05-06 17:45:38,353 ] botocore.regions - DEBUG - Selecting from endpoint provider's list of auth schemes: "sigv4". User selected auth scheme is: "None"
+[ 2026-05-06 17:45:38,353 ] botocore.regions - DEBUG - Selected auth type "v4" as "v4" with signing context params: {'region': 'us-east-1', 'signing_name': 's3', 'disableDoubleEncoding': True}
+[ 2026-05-06 17:45:38,354 ] botocore.hooks - DEBUG - Event before-call.s3.ListObjects: calling handler <function add_expect_header at 0x0000029308282310>
+[ 2026-05-06 17:45:38,355 ] botocore.hooks - DEBUG - Event before-call.s3.ListObjects: calling handler <bound method S3ExpressIdentityResolver.apply_signing_cache_key of <botocore.utils.S3ExpressIdentityResolver object at 0x000002933A033040>>
+[ 2026-05-06 17:45:38,355 ] botocore.hooks - DEBUG - Event before-call.s3.ListObjects: calling handler <function add_recursion_detection_header at 0x000002930827B8B0>
+[ 2026-05-06 17:45:38,355 ] botocore.hooks - DEBUG - Event before-call.s3.ListObjects: calling handler <function inject_api_version_header_if_needed at 0x0000029308283670>
+[ 2026-05-06 17:45:38,356 ] botocore.endpoint - DEBUG - Making request for OperationModel(name=ListObjects) with params: {'url_path': '', 'query_string': {'prefix': 'model.pkl', 'encoding-type': 'url'}, 'method': 'GET', 'headers': {'User-Agent': 'Boto3/1.42.97 md/Botocore#1.42.97 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.9.0 md/pyimpl#CPython m/e,b,D,C,Z cfg/retry-mode#legacy Botocore/1.42.97 Resource'}, 'body': b'', 'auth_path': '/my-model-mlopsproj-02/', 'url': 'https://my-model-mlopsproj-02.s3.amazonaws.com/?prefix=model.pkl&encoding-type=url', 'context': {'client_region': 'us-east-1', 'client_config': <botocore.config.Config object at 0x0000029339FCC430>, 'has_streaming_input': False, 'auth_type': 'v4', 'unsigned_payload': None, 'auth_options': ['aws.auth#sigv4'], 'encoding_type_auto_set': True, 's3_redirect': {'redirected': False, 'bucket': 'my-model-mlopsproj-02', 'params': {'Bucket': 'my-model-mlopsproj-02', 'Prefix': 'model.pkl', 'EncodingType': 'url'}}, 'input_params': {'Bucket': 'my-model-mlopsproj-02', 'Prefix': 'model.pkl'}, 'signing': {'region': 'us-east-1', 'signing_name': 's3', 'disableDoubleEncoding': True}, 'endpoint_properties': {'authSchemes': [{'disableDoubleEncoding': True, 'name': 'sigv4', 'signingName': 's3', 'signingRegion': 'us-east-1'}]}}}
+[ 2026-05-06 17:45:38,356 ] botocore.hooks - DEBUG - Event request-created.s3.ListObjects: calling handler <bound method RequestSigner.handler of <botocore.signers.RequestSigner object at 0x0000029339FCC460>>
+[ 2026-05-06 17:45:38,356 ] botocore.hooks - DEBUG - Event choose-signer.s3.ListObjects: calling handler <bound method ClientCreator._default_s3_presign_to_sigv2 of <botocore.client.ClientCreator object at 0x00000293393852E0>>
+[ 2026-05-06 17:45:38,356 ] botocore.hooks - DEBUG - Event choose-signer.s3.ListObjects: calling handler <function set_operation_specific_signer at 0x000002930827BAF0>
+[ 2026-05-06 17:45:38,356 ] botocore.hooks - DEBUG - Event before-sign.s3.ListObjects: calling handler <function remove_arn_from_signing_path at 0x00000293082851F0>
+[ 2026-05-06 17:45:38,356 ] botocore.hooks - DEBUG - Event before-sign.s3.ListObjects: calling handler <function _set_extra_headers_for_unsigned_request at 0x0000029308285820>
+[ 2026-05-06 17:45:38,356 ] botocore.hooks - DEBUG - Event before-sign.s3.ListObjects: calling handler <bound method S3ExpressIdentityResolver.resolve_s3express_identity of <botocore.utils.S3ExpressIdentityResolver object at 0x000002933A033040>>
+[ 2026-05-06 17:45:38,356 ] botocore.auth - DEBUG - Calculating signature using v4 auth.
+[ 2026-05-06 17:45:38,356 ] botocore.auth - DEBUG - CanonicalRequest:
+GET
+/
+encoding-type=url&prefix=model.pkl
+host:my-model-mlopsproj-02.s3.amazonaws.com
+x-amz-content-sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+x-amz-date:20260506T121538Z
+
+host;x-amz-content-sha256;x-amz-date
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+[ 2026-05-06 17:45:38,356 ] botocore.auth - DEBUG - StringToSign:
+AWS4-HMAC-SHA256
+20260506T121538Z
+20260506/us-east-1/s3/aws4_request
+d113dbe0bc1fe20c9d71c6af4bdbd850b73eff6c3fa588ad0265fbe98be154c7
+[ 2026-05-06 17:45:38,360 ] botocore.auth - DEBUG - Signature:
+2d3edc5c49a898b7fcd38eea13a6058af7ff480dd1efa637205458da6ebbfb5b
+[ 2026-05-06 17:45:38,360 ] botocore.hooks - DEBUG - Event request-created.s3.ListObjects: calling handler <bound method UserAgentString.rebuild_and_replace_user_agent_handler of <botocore.useragent.UserAgentString object at 0x000002933A022A00>>
+[ 2026-05-06 17:45:38,362 ] botocore.hooks - DEBUG - Event request-created.s3.ListObjects: calling handler <function add_retry_headers at 0x0000029308285040>
+[ 2026-05-06 17:45:38,366 ] botocore.endpoint - DEBUG - Sending http request: <AWSPreparedRequest stream_output=False, method=GET, url=https://my-model-mlopsproj-02.s3.amazonaws.com/?prefix=model.pkl&encoding-type=url, headers={'User-Agent': b'Boto3/1.42.97 md/Botocore#1.42.97 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.9.0 md/pyimpl#CPython m/e,b,D,C,Z cfg/retry-mode#legacy Botocore/1.42.97 Resource', 'X-Amz-Date': b'20260506T121538Z', 'X-Amz-Content-SHA256': b'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855', 'Authorization': b'AWS4-HMAC-SHA256 Credential=AKIA4XLGVUBMM72QG7LX/20260506/us-east-1/s3/aws4_request, SignedHeaders=host;x-amz-content-sha256;x-amz-date, Signature=2d3edc5c49a898b7fcd38eea13a6058af7ff480dd1efa637205458da6ebbfb5b', 'amz-sdk-invocation-id': b'479cf8ac-5de6-4cc4-9c14-27606f1524a6', 'amz-sdk-request': b'attempt=1'}>
+[ 2026-05-06 17:45:38,370 ] botocore.httpsession - DEBUG - Certificate path: D:\MLOPS\proj1\vehicle\lib\site-packages\certifi\cacert.pem
+[ 2026-05-06 17:45:38,374 ] urllib3.connectionpool - DEBUG - Resetting dropped connection: my-model-mlopsproj-02.s3.amazonaws.com
+[ 2026-05-06 17:45:39,983 ] urllib3.connectionpool - DEBUG - https://my-model-mlopsproj-02.s3.amazonaws.com:443 "GET /?prefix=model.pkl&encoding-type=url HTTP/1.1" 200 None
+[ 2026-05-06 17:45:39,984 ] botocore.hooks - DEBUG - Event before-parse.s3.ListObjects: calling handler <function _handle_200_error at 0x0000029308285550>
+[ 2026-05-06 17:45:39,984 ] botocore.hooks - DEBUG - Event before-parse.s3.ListObjects: calling handler <function handle_expires_header at 0x00000293082853A0>
+[ 2026-05-06 17:45:39,985 ] botocore.parsers - DEBUG - Response headers: {'x-amz-id-2': 'nnKP3+6qm4yEJUXtoq8F09slpkWvSEfF1e93arvO8od+QHTICoM7z3fI9/8hfJiPnNAAY62Q6+A=', 'x-amz-request-id': 'DT16RJBE2D0QH2TK', 'Date': 'Wed, 06 May 2026 12:15:27 GMT', 'x-amz-bucket-region': 'us-east-1', 'Content-Type': 'application/xml', 'Transfer-Encoding': 'chunked', 'Server': 'AmazonS3'}
+[ 2026-05-06 17:45:39,985 ] botocore.parsers - DEBUG - Response body:
+b'<?xml version="1.0" encoding="UTF-8"?>\n<ListBucketResult xmlns="http://s3.amazonaws.com/doc/2006-03-01/"><Name>my-model-mlopsproj-02</Name><Prefix>model.pkl</Prefix><Marker></Marker><MaxKeys>1000</MaxKeys><EncodingType>url</EncodingType><IsTruncated>false</IsTruncated><Contents><Key>model.pkl</Key><LastModified>2026-05-06T12:11:57.000Z</LastModified><ETag>&quot;ec1085c702f218ebd43663ab211c856d-2&quot;</ETag><ChecksumAlgorithm>CRC32</ChecksumAlgorithm><ChecksumType>COMPOSITE</ChecksumType><Size>9394438</Size><Owner><ID>7d63a387fa12090e223c9a4a31af350f692bcd56974015fa97f53b5e3627f6d8</ID></Owner><StorageClass>STANDARD</StorageClass></Contents></ListBucketResult>'
+[ 2026-05-06 17:45:39,986 ] botocore.hooks - DEBUG - Event needs-retry.s3.ListObjects: calling handler <function _update_status_code at 0x0000029308285700>
+[ 2026-05-06 17:45:39,986 ] botocore.hooks - DEBUG - Event needs-retry.s3.ListObjects: calling handler <botocore.retryhandler.RetryHandler object at 0x000002933A022F40>
+[ 2026-05-06 17:45:39,986 ] botocore.retryhandler - DEBUG - No retry needed.
+[ 2026-05-06 17:45:39,986 ] botocore.hooks - DEBUG - Event needs-retry.s3.ListObjects: calling handler <bound method S3RegionRedirectorv2.redirect_from_error of <botocore.utils.S3RegionRedirectorv2 object at 0x000002933A022FD0>>
+[ 2026-05-06 17:45:39,986 ] botocore.hooks - DEBUG - Event after-call.s3.ListObjects: calling handler <function decode_list_object at 0x0000029308283310>
+[ 2026-05-06 17:45:39,987 ] boto3.resources.factory - DEBUG - Loading s3:ObjectSummary
+[ 2026-05-06 17:45:39,987 ] boto3.resources.model - DEBUG - Renaming ObjectSummary attribute key
+[ 2026-05-06 17:45:39,988 ] botocore.hooks - DEBUG - Event creating-resource-class.s3.ObjectSummary: calling handler <function lazy_call.<locals>._handler at 0x00000293392E2C10>
+[ 2026-05-06 17:45:39,988 ] root - INFO - Exited the get_file_object method of SimpleStorageService class
+[ 2026-05-06 17:45:39,988 ] boto3.resources.action - DEBUG - Calling s3:get_object with {'Bucket': 'my-model-mlopsproj-02', 'Key': 'model.pkl'}
+[ 2026-05-06 17:45:39,989 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.GetObject: calling handler <function sse_md5 at 0x0000029308282040>
+[ 2026-05-06 17:45:39,989 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.GetObject: calling handler <function validate_bucket_name at 0x000002930827BF70>
+[ 2026-05-06 17:45:39,989 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.GetObject: calling handler <function remove_bucket_from_url_paths_from_model at 0x00000293082850D0>
+[ 2026-05-06 17:45:39,989 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.GetObject: calling handler <bound method S3RegionRedirectorv2.annotate_request_context of <botocore.utils.S3RegionRedirectorv2 object at 0x000002933A022FD0>>
+[ 2026-05-06 17:45:39,989 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.GetObject: calling handler <bound method ClientCreator._inject_s3_input_parameters of <botocore.client.ClientCreator object at 0x00000293393852E0>>
+[ 2026-05-06 17:45:39,990 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.GetObject: calling handler <function generate_idempotent_uuid at 0x000002930827BDC0>
+[ 2026-05-06 17:45:39,990 ] botocore.hooks - DEBUG - Event before-parameter-build.s3.GetObject: calling handler <function _handle_request_validation_mode_member at 0x0000029308285790>
+[ 2026-05-06 17:45:39,990 ] botocore.hooks - DEBUG - Event before-endpoint-resolution.s3: calling handler <function customize_endpoint_resolver_builtins at 0x0000029308285280>
+[ 2026-05-06 17:45:39,990 ] botocore.hooks - DEBUG - Event before-endpoint-resolution.s3: calling handler <bound method S3RegionRedirectorv2.redirect_from_cache of <botocore.utils.S3RegionRedirectorv2 object at 0x000002933A022FD0>>
+[ 2026-05-06 17:45:39,990 ] botocore.regions - DEBUG - Calling endpoint provider with parameters: {'Bucket': 'my-model-mlopsproj-02', 'Region': 'us-east-1', 'UseFIPS': False, 'UseDualStack': False, 'ForcePathStyle': False, 'Accelerate': False, 'UseGlobalEndpoint': True, 'Key': 'model.pkl', 'DisableMultiRegionAccessPoints': False, 'UseArnRegion': True, 'DisableS3ExpressSessionAuth': False}
+[ 2026-05-06 17:45:39,990 ] botocore.regions - DEBUG - Endpoint provider result: https://my-model-mlopsproj-02.s3.amazonaws.com
+[ 2026-05-06 17:45:39,990 ] botocore.regions - DEBUG - Selecting from endpoint provider's list of auth schemes: "sigv4". User selected auth scheme is: "None"
+[ 2026-05-06 17:45:39,990 ] botocore.regions - DEBUG - Selected auth type "v4" as "v4" with signing context params: {'region': 'us-east-1', 'signing_name': 's3', 'disableDoubleEncoding': True}
+[ 2026-05-06 17:45:39,990 ] botocore.hooks - DEBUG - Event before-call.s3.GetObject: calling handler <function add_expect_header at 0x0000029308282310>
+[ 2026-05-06 17:45:39,990 ] botocore.hooks - DEBUG - Event before-call.s3.GetObject: calling handler <bound method S3ExpressIdentityResolver.apply_signing_cache_key of <botocore.utils.S3ExpressIdentityResolver object at 0x000002933A033040>>
+[ 2026-05-06 17:45:39,990 ] botocore.hooks - DEBUG - Event before-call.s3.GetObject: calling handler <function add_recursion_detection_header at 0x000002930827B8B0>
+[ 2026-05-06 17:45:39,990 ] botocore.hooks - DEBUG - Event before-call.s3.GetObject: calling handler <function inject_api_version_header_if_needed at 0x0000029308283670>
+[ 2026-05-06 17:45:39,990 ] botocore.endpoint - DEBUG - Making request for OperationModel(name=GetObject) with params: {'url_path': '/model.pkl', 'query_string': {}, 'method': 'GET', 'headers': {'x-amz-checksum-mode': 'ENABLED', 'User-Agent': 'Boto3/1.42.97 md/Botocore#1.42.97 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.9.0 md/pyimpl#CPython m/e,D,b,Z cfg/retry-mode#legacy Botocore/1.42.97 Resource'}, 'body': b'', 'auth_path': '/my-model-mlopsproj-02/model.pkl', 'url': 'https://my-model-mlopsproj-02.s3.amazonaws.com/model.pkl', 'context': {'client_region': 'us-east-1', 'client_config': <botocore.config.Config object at 0x0000029339FCC430>, 'has_streaming_input': False, 'auth_type': 'v4', 'unsigned_payload': None, 'auth_options': ['aws.auth#sigv4'], 's3_redirect': {'redirected': False, 'bucket': 'my-model-mlopsproj-02', 'params': {'Bucket': 'my-model-mlopsproj-02', 'Key': 'model.pkl', 'ChecksumMode': 'ENABLED'}}, 'input_params': {'Bucket': 'my-model-mlopsproj-02', 'Key': 'model.pkl'}, 'signing': {'region': 'us-east-1', 'signing_name': 's3', 'disableDoubleEncoding': True}, 'endpoint_properties': {'authSchemes': [{'disableDoubleEncoding': True, 'name': 'sigv4', 'signingName': 's3', 'signingRegion': 'us-east-1'}]}, 'checksum': {'response_algorithms': ['crc32', 'sha1', 'sha256', 'sha512']}}}
+[ 2026-05-06 17:45:39,990 ] botocore.hooks - DEBUG - Event request-created.s3.GetObject: calling handler <bound method RequestSigner.handler of <botocore.signers.RequestSigner object at 0x0000029339FCC460>>
+[ 2026-05-06 17:45:39,990 ] botocore.hooks - DEBUG - Event choose-signer.s3.GetObject: calling handler <bound method ClientCreator._default_s3_presign_to_sigv2 of <botocore.client.ClientCreator object at 0x00000293393852E0>>
+[ 2026-05-06 17:45:39,990 ] botocore.hooks - DEBUG - Event choose-signer.s3.GetObject: calling handler <function set_operation_specific_signer at 0x000002930827BAF0>
+[ 2026-05-06 17:45:39,990 ] botocore.hooks - DEBUG - Event before-sign.s3.GetObject: calling handler <function remove_arn_from_signing_path at 0x00000293082851F0>
+[ 2026-05-06 17:45:39,990 ] botocore.hooks - DEBUG - Event before-sign.s3.GetObject: calling handler <function _set_extra_headers_for_unsigned_request at 0x0000029308285820>
+[ 2026-05-06 17:45:39,990 ] botocore.hooks - DEBUG - Event before-sign.s3.GetObject: calling handler <bound method S3ExpressIdentityResolver.resolve_s3express_identity of <botocore.utils.S3ExpressIdentityResolver object at 0x000002933A033040>>
+[ 2026-05-06 17:45:39,990 ] botocore.auth - DEBUG - Calculating signature using v4 auth.
+[ 2026-05-06 17:45:39,990 ] botocore.auth - DEBUG - CanonicalRequest:
+GET
+/model.pkl
+
+host:my-model-mlopsproj-02.s3.amazonaws.com
+x-amz-checksum-mode:ENABLED
+x-amz-content-sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+x-amz-date:20260506T121539Z
+
+host;x-amz-checksum-mode;x-amz-content-sha256;x-amz-date
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+[ 2026-05-06 17:45:39,990 ] botocore.auth - DEBUG - StringToSign:
+AWS4-HMAC-SHA256
+20260506T121539Z
+20260506/us-east-1/s3/aws4_request
+e716812d5b59ee56d0eb6a26bebe7a033b360504c1810aa9d69b14aa6cdb5999
+[ 2026-05-06 17:45:39,990 ] botocore.auth - DEBUG - Signature:
+646f772f01471c43a6221095019fce01004cad5e710f5165f14f8a641279fc29
+[ 2026-05-06 17:45:39,990 ] botocore.hooks - DEBUG - Event request-created.s3.GetObject: calling handler <bound method UserAgentString.rebuild_and_replace_user_agent_handler of <botocore.useragent.UserAgentString object at 0x000002933A022A00>>
+[ 2026-05-06 17:45:39,990 ] botocore.hooks - DEBUG - Event request-created.s3.GetObject: calling handler <function add_retry_headers at 0x0000029308285040>
+[ 2026-05-06 17:45:39,990 ] botocore.endpoint - DEBUG - Sending http request: <AWSPreparedRequest stream_output=True, method=GET, url=https://my-model-mlopsproj-02.s3.amazonaws.com/model.pkl, headers={'x-amz-checksum-mode': b'ENABLED', 'User-Agent': b'Boto3/1.42.97 md/Botocore#1.42.97 ua/2.1 os/windows#10 md/arch#amd64 lang/python#3.9.0 md/pyimpl#CPython m/e,D,b,Z cfg/retry-mode#legacy Botocore/1.42.97 Resource', 'X-Amz-Date': b'20260506T121539Z', 'X-Amz-Content-SHA256': b'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855', 'Authorization': b'AWS4-HMAC-SHA256 Credential=AKIA4XLGVUBMM72QG7LX/20260506/us-east-1/s3/aws4_request, SignedHeaders=host;x-amz-checksum-mode;x-amz-content-sha256;x-amz-date, Signature=646f772f01471c43a6221095019fce01004cad5e710f5165f14f8a641279fc29', 'amz-sdk-invocation-id': b'1cb694d9-0f1f-43e0-a6b5-eaa4c7e9b730', 'amz-sdk-request': b'attempt=1'}>
+[ 2026-05-06 17:45:39,990 ] botocore.httpsession - DEBUG - Certificate path: D:\MLOPS\proj1\vehicle\lib\site-packages\certifi\cacert.pem
+[ 2026-05-06 17:45:40,455 ] urllib3.connectionpool - DEBUG - https://my-model-mlopsproj-02.s3.amazonaws.com:443 "GET /model.pkl HTTP/1.1" 200 9394438
+[ 2026-05-06 17:45:40,455 ] botocore.httpchecksum - DEBUG - Skipping checksum validation. Response did not contain one of the following algorithms: ['crc32', 'sha1', 'sha256', 'sha512'].
+[ 2026-05-06 17:45:40,455 ] botocore.hooks - DEBUG - Event before-parse.s3.GetObject: calling handler <function _handle_200_error at 0x0000029308285550>
+[ 2026-05-06 17:45:40,455 ] botocore.hooks - DEBUG - Event before-parse.s3.GetObject: calling handler <function handle_expires_header at 0x00000293082853A0>
+[ 2026-05-06 17:45:40,456 ] botocore.parsers - DEBUG - Response headers: {'x-amz-id-2': 'Y0vIJOMxm9JeXTx0o9AWWVApUkAoWnO2ylZQ5ZWOR63VsbV9Zx5eURxV4riYzh9w9+Zpd0LpXps=', 'x-amz-request-id': 'DT13J4C45XP6BVNJ', 'Date': 'Wed, 06 May 2026 12:15:27 GMT', 'Last-Modified': 'Wed, 06 May 2026 12:11:57 GMT', 'ETag': '"ec1085c702f218ebd43663ab211c856d-2"', 'x-amz-checksum-crc32': 'rjC65g==-2', 'x-amz-checksum-type': 'COMPOSITE', 'x-amz-server-side-encryption': 'AES256', 'Accept-Ranges': 'bytes', 'Content-Type': 'binary/octet-stream', 'Content-Length': '9394438', 'Server': 'AmazonS3'}
+[ 2026-05-06 17:45:40,456 ] botocore.parsers - DEBUG - Response body:
+<botocore.response.StreamingBody object at 0x000002933BA91820>
+[ 2026-05-06 17:45:40,456 ] botocore.hooks - DEBUG - Event needs-retry.s3.GetObject: calling handler <function _update_status_code at 0x0000029308285700>
+[ 2026-05-06 17:45:40,456 ] botocore.hooks - DEBUG - Event needs-retry.s3.GetObject: calling handler <botocore.retryhandler.RetryHandler object at 0x000002933A022F40>
+[ 2026-05-06 17:45:40,456 ] botocore.retryhandler - DEBUG - No retry needed.
+[ 2026-05-06 17:45:40,456 ] botocore.hooks - DEBUG - Event needs-retry.s3.GetObject: calling handler <bound method S3RegionRedirectorv2.redirect_from_error of <botocore.utils.S3RegionRedirectorv2 object at 0x000002933A022FD0>>
+[ 2026-05-06 17:45:40,456 ] boto3.resources.action - DEBUG - Response: {'ResponseMetadata': {'RequestId': 'DT13J4C45XP6BVNJ', 'HostId': 'Y0vIJOMxm9JeXTx0o9AWWVApUkAoWnO2ylZQ5ZWOR63VsbV9Zx5eURxV4riYzh9w9+Zpd0LpXps=', 'HTTPStatusCode': 200, 'HTTPHeaders': {'x-amz-id-2': 'Y0vIJOMxm9JeXTx0o9AWWVApUkAoWnO2ylZQ5ZWOR63VsbV9Zx5eURxV4riYzh9w9+Zpd0LpXps=', 'x-amz-request-id': 'DT13J4C45XP6BVNJ', 'date': 'Wed, 06 May 2026 12:15:27 GMT', 'last-modified': 'Wed, 06 May 2026 12:11:57 GMT', 'etag': '"ec1085c702f218ebd43663ab211c856d-2"', 'x-amz-checksum-crc32': 'rjC65g==-2', 'x-amz-checksum-type': 'COMPOSITE', 'x-amz-server-side-encryption': 'AES256', 'accept-ranges': 'bytes', 'content-type': 'binary/octet-stream', 'content-length': '9394438', 'server': 'AmazonS3'}, 'RetryAttempts': 0}, 'AcceptRanges': 'bytes', 'LastModified': datetime.datetime(2026, 5, 6, 12, 11, 57, tzinfo=tzutc()), 'ContentLength': 9394438, 'ETag': '"ec1085c702f218ebd43663ab211c856d-2"', 'ChecksumCRC32': 'rjC65g==-2', 'ChecksumType': 'COMPOSITE', 'ContentType': 'binary/octet-stream', 'ServerSideEncryption': 'AES256', 'Metadata': {}, 'Body': <botocore.response.StreamingBody object at 0x000002933BA91820>}
+[ 2026-05-06 17:45:57,104 ] root - INFO - Production model loaded from S3 bucket.
+[ 2026-05-06 17:45:57,107 ] root - INFO - Starting prediction process.
+[ 2026-05-06 17:45:57,114 ] root - INFO - Using the trained model to get predictions
